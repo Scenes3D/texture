@@ -1,3 +1,5 @@
+<img src="./img/preview.jpg" alt="Preview" width="100%" />
+
 # Three.js TSL
 
 ## Setup
